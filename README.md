@@ -17,7 +17,6 @@
 **Статья:** https://codeburst.io/todo-app-with-react-native-f889e97e398e
 
 ## Структура репозитория
-
 P_project/
 
 ├── app1/               # Игра
@@ -38,8 +37,4 @@ P_project/
 ```bash
 cd app1
 npx expo startОтсканируй QR-код в приложении Expo Go или нажми w для открытия в браузере.Запуск app2 (ToDo)Bashcd app2
-npx expo startОтсканируй QR-код в приложении Expo Go или нажми w для открытия в браузере.СкриншотыСкриншоты обоих приложений находятся в папке screenshots.Технологии
-React Native
-Expo
-Redux Toolkit (в app1)
-TypeScript
+npx expo startОтсканируй QR-код в приложении Expo Go или нажми w для открытия в браузере.СкриншотыСкриншоты обоих приложений находятся в папке screenshots.
