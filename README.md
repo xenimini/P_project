@@ -36,5 +36,8 @@ P_project/
 
 ```bash
 cd app1
-npx expo startОтсканируй QR-код в приложении Expo Go или нажми w для открытия в браузере.Запуск app2 (ToDo)Bashcd app2
+npx expo startОтсканируй QR-код в приложении Expo Go или нажми w для открытия в браузере.
+```
+```bash
+Запуск app2 (ToDo)Bashcd app2
 npx expo startОтсканируй QR-код в приложении Expo Go или нажми w для открытия в браузере.СкриншотыСкриншоты обоих приложений находятся в папке screenshots.
