@@ -17,6 +17,7 @@
 **Статья:** https://codeburst.io/todo-app-with-react-native-f889e97e398e
 
 ## Структура репозитория
+
 P_project/
 
 ├── app1/               # Игра
@@ -25,22 +26,51 @@ P_project/
 
 ├── screenshots/        # Скриншоты приложений
 
-└── README.mdТекст
+└── README.md
+Текст
+## Что нужно установить
+
+Перед запуском убедись, что установлено:
+
+1. **Node.js** (LTS)  
+   Скачать: https://nodejs.org
+
+2. **Expo Go** (на телефоне или планшете)  
+   - Android: Google Play  
+   - iOS: App Store  
+
+   Либо можно запускать в браузере без Expo Go.
+
 ## Как запустить
 
-Требования:
-- Node.js
-- Expo Go на телефоне/планшете (или браузер)
-
-### Запуск app1 (игра)
+### app1 (игра)
 
 ```bash
 cd app1
-npx expo startОтсканируй QR-код в приложении Expo Go или нажми w для открытия в браузере.
+npm install
+npx expo start
 ```
+После запуска:
 
-### Запуск app2 (ToDo)Bashcd app2
+Отсканируй QR-код в приложении Expo Go
+Или нажми w в терминале, чтобы открыть в браузере
+
+### app2 (ToDo)
 ```bash
-npx expo startОтсканируй QR-код в приложении Expo Go или нажми w для открытия в браузере.
+Bashcd app2
+npm install
+npx expo start
 ```
-СкриншотыСкриншоты обоих приложений находятся в папке screenshots.
+После запуска:
+
+Отсканируй QR-код в приложении Expo Go
+Или нажми w в терминале, чтобы открыть в браузере
+
+## Скриншоты
+Скриншоты обоих приложений находятся в папке screenshots.
+
+## Технологии
+React Native
+Expo
+Redux Toolkit (только в app1)
+TypeScript
